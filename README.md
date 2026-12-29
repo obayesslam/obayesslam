@@ -7,6 +7,7 @@ I am an electrical power engineering student at Cairo University, currently in m
 ## Skills
 
 - MATLAB
+- Simulink and Simscape
 - Electrical engineering fundamentals
 - Technical documentation
 
@@ -18,7 +19,7 @@ I am an electrical power engineering student at Cairo University, currently in m
 
 ## Projects
 
-Projects will be added here as I build and document them.
+- [DC Motor Speed Control with PI Controller](https://github.com/obayesslam/DC-Motor-PID-Control) — MATLAB/Simulink model that maintains 1500 rpm and recovers after a sudden 0.05 N·m load torque.
 
 ---
 
