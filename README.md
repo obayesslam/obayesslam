@@ -11,6 +11,12 @@ I am an electrical power engineering student at Cairo University, currently in m
 - Electrical engineering fundamentals
 - Technical documentation
 
+## Certifications
+
+- MATLAB Onramp — MathWorks
+- Simulink Onramp — MathWorks
+- Simscape Onramp — MathWorks
+
 ## Currently Learning
 
 - Arduino
